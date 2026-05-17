@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="welcome.js" type="module"></script>
+  <title>Kiegészítő telepítés</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: rgba(0, 0, 0, 0.08);
+      font-family: Arial, sans-serif;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #1f2937;
+    }
+
+    .popup {
+      width: 650px;
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+      padding: 42px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .top {
+      text-align: center;
+    }
+
+    .title {
+      font-size: 32px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .subtitle {
+      font-size: 18px;
+      line-height: 1.5;
+      color: #6b7280;
+    }
+
+    .extensions {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 26px;
+      margin-top: 40px;
+    }
+
+    .extension-card {
+      width: 230px;
+      border: 1px solid #e5e7eb;
+      border-radius: 16px;
+      padding: 28px 24px;
+      text-align: center;
+      background: #fafafa;
+      position: relative;
+    }
+
+    .logo {
+      width: 86px;
+      height: 86px;
+      border-radius: 30%;
+      margin: 0 auto 18px auto;
+      background: #e5e7eb;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #9ca3af;
+      font-size: 13px;
+      font-weight: bold;
+
+      img {
+        border-radius: inherit;
+        height: 80%;
+      }
+    }
+
+    .name {
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .desc {
+      font-size: 15px;
+      line-height: 1.5;
+      color: #6b7280;
+    }
+
+    .installed {
+      margin-top: 22px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      background: #eafaf0;
+      color: #15803d;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .check {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #22c55e;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+    }
+
+    .plus {
+      font-size: 42px;
+      color: #9ca3af;
+      font-weight: 300;
+    }
+
+    .needed {
+      margin-top: 22px;
+      display: inline-block;
+      padding: 10px 16px;
+      background: #fff7ed;
+      color: #c2410c;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      animation: pulse 2s ease 0s infinite normal forwards;
+    }
+
+    .bottom {
+      margin-top: 15px;
+      text-align: center;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 58px;
+      border-radius: 14px;
+      background: #16a34a;
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 700;
+      transition: 0.2s;
+    }
+
+    .button:hover {
+      cursor: pointer;
+      background: #15803d;
+    }
+
+    .small {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #6b7280;
+      line-height: 1.5;
+    }
+
+    @keyframes pulse {
+      0% {
+        animation-timing-function: ease-out;
+        transform: scale(1);
+      }
+
+      50% {
+        animation-timing-function: ease-out;
+        transform: scale(1.05);
+      }
+
+      100% {
+        animation-timing-function: ease-out;
+        transform: scale(1);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="popup">
+
+    <div class="top">
+      <div class="title">
+        Van már reklámblokkolód?
+      </div>
+
+      <div class="subtitle">
+        Ez a bővítmény egy alap reklámblokkoló nélkül nem tudja 100%-ban eltüntetni a hirdetéseket. A teljes reklámmentes működéshez az
+        <strong>uBlock Origin Lite</strong> bővítmény telepítése is szükséges.
+      </div>
+    </div>
+
+    <div class="extensions">
+      <div class="extension-card">
+
+        <div class="logo">
+          <img src="icons/icon48.png">
+        </div>
+
+        <div class="name">
+          Sorozatbarát<br>Reklámblokkoló
+        </div>
+
+        <div class="desc">
+          A <strong>SorozatBarát</strong> oldalához készült bővítmény.
+        </div>
+
+        <div class="installed">
+          <div class="check">✓</div>
+          Telepítve
+        </div>
+
+      </div>
+
+      <div class="plus">
+        +
+      </div>
+
+      <div class="extension-card">
+
+        <div class="logo">
+          <img src="ubo.png">
+        </div>
+
+        <div class="name">
+          uBlock Origin Lite
+        </div>
+
+        <div class="desc">
+          Általános reklámblokkoló, világszerte használják.
+        </div>
+
+        <div class="needed">
+          Telepítés szükséges
+        </div>
+
+      </div>
+
+
+
+    </div>
+
+    <div class="bottom">
+
+      <div id="install" class="button">
+        uBlock Origin Lite telepítése
+      </div>
+
+      <div class="small">
+        Ha már fel van telepítve egy reklámblokkoló, nyugodtan zárd be ezt az ablakot.
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>

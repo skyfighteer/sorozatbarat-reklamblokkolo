@@ -1,0 +1,7 @@
+{
+  "extends": "../../configs/tsconfig-base.json",
+  "include": ["./src/index.ts", "./src/background.ts", "./src/welcome.ts"],
+  "compilerOptions": {
+    "types": ["chrome-types", "node"]
+  }
+}
